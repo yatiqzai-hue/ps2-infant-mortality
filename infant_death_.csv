@@ -1,0 +1,245 @@
+"Notes","State","State Code","Mother's Bridged Race","Mother's Bridged Race Code",Deaths,Births,Death Rate
+,"Alabama","01","Asian or Pacific Islander","A-PI",22,3396,6.48
+,"Alabama","01","Black or African American","2054-5",610,55830,10.93
+,"Alabama","01","White","2106-3",650,115481,5.63
+,"Alabama","01","Not Reported","100",1673,173850,9.62
+,"Alaska","02","American Indian or Alaska Native","1002-5",68,6827,9.96
+,"Alaska","02","Asian or Pacific Islander","A-PI",13,3249,4.00 (Unreliable)
+,"Alaska","02","Black or African American","2054-5",13,1528,8.51 (Unreliable)
+,"Alaska","02","White","2106-3",78,18749,4.16
+,"Alaska","02","Not Reported","100",244,28195,8.65
+,"Arizona","04","American Indian or Alaska Native","1002-5",115,14572,7.89
+,"Arizona","04","Asian or Pacific Islander","A-PI",63,10800,5.83
+,"Arizona","04","Black or African American","2054-5",167,16709,9.99
+,"Arizona","04","White","2106-3",1013,199889,5.07
+,"Arizona","04","Not Reported","100",1743,233410,7.47
+,"Arkansas","05","Asian or Pacific Islander","A-PI",30,4310,6.96
+,"Arkansas","05","Black or African American","2054-5",267,22842,11.69
+,"Arkansas","05","White","2106-3",533,83033,6.42
+,"Arkansas","05","Not Reported","100",1132,106687,10.61
+,"California","06","American Indian or Alaska Native","1002-5",66,9851,6.70
+,"California","06","Asian or Pacific Islander","A-PI",781,240600,3.25
+,"California","06","Black or African American","2054-5",730,89181,8.19
+,"California","06","White","2106-3",4211,1033425,4.07
+,"California","06","Not Reported","100",6726,1259971,5.34
+,"Colorado","08","Asian or Pacific Islander","A-PI",42,9799,4.29
+,"Colorado","08","Black or African American","2054-5",97,12797,7.58
+,"Colorado","08","White","2106-3",745,165012,4.51
+,"Colorado","08","Not Reported","100",1172,186826,6.27
+,"Connecticut","09","Asian or Pacific Islander","A-PI",20,7483,2.67
+,"Connecticut","09","Black or African American","2054-5",140,16807,8.33
+,"Connecticut","09","White","2106-3",293,79195,3.70
+,"Connecticut","09","Not Reported","100",616,104462,5.90
+,"Delaware","10","Asian or Pacific Islander","A-PI",10,2100,4.76 (Unreliable)
+,"Delaware","10","Black or African American","2054-5",116,9712,11.94
+,"Delaware","10","White","2106-3",72,20132,3.58
+,"Delaware","10","Not Reported","100",248,31690,7.83
+,"District of Columbia","11","Black or African American","2054-5",159,14462,10.99
+,"District of Columbia","11","White","2106-3",29,11754,2.47
+,"District of Columbia","11","Not Reported","100",204,25609,7.97
+,"Florida","12","Asian or Pacific Islander","A-PI",130,24601,5.28
+,"Florida","12","Black or African American","2054-5",1717,165324,10.39
+,"Florida","12","White","2106-3",2190,473880,4.62
+,"Florida","12","Not Reported","100",5185,650364,7.97
+,"Georgia","13","Asian or Pacific Islander","A-PI",85,20103,4.23
+,"Georgia","13","Black or African American","2054-5",1511,141644,10.67
+,"Georgia","13","White","2106-3",1101,219388,5.02
+,"Georgia","13","Not Reported","100",3312,372676,8.89
+,"Hawaii","15","Asian or Pacific Islander","A-PI",178,32387,5.50
+,"Hawaii","15","Black or African American","2054-5",29,1934,14.99
+,"Hawaii","15","White","2106-3",88,16833,5.23
+,"Hawaii","15","Not Reported","100",312,46940,6.65
+,"Idaho","16","American Indian or Alaska Native","1002-5",13,1153,11.27 (Unreliable)
+,"Idaho","16","White","2106-3",274,61837,4.43
+,"Idaho","16","Not Reported","100",440,66351,6.63
+,"Illinois","17","Asian or Pacific Islander","A-PI",118,29956,3.94
+,"Illinois","17","Black or African American","2054-5",965,78912,12.23
+,"Illinois","17","White","2106-3",1574,324878,4.84
+,"Illinois","17","Not Reported","100",2933,393837,7.45
+,"Indiana","18","Asian or Pacific Islander","A-PI",48,7946,6.04
+,"Indiana","18","Black or African American","2054-5",384,34056,11.28
+,"Indiana","18","White","2106-3",1238,202289,6.12
+,"Indiana","18","Not Reported","100",2156,238211,9.05
+,"Iowa","19","Asian or Pacific Islander","A-PI",28,4411,6.35
+,"Iowa","19","Black or African American","2054-5",96,9417,10.19
+,"Iowa","19","White","2106-3",453,99236,4.56
+,"Iowa","19","Not Reported","100",682,109455,6.23
+,"Kansas","20","Asian or Pacific Islander","A-PI",20,4368,4.58
+,"Kansas","20","Black or African American","2054-5",109,9377,11.62
+,"Kansas","20","White","2106-3",509,93560,5.44
+,"Kansas","20","Not Reported","100",789,103482,7.62
+,"Kentucky","21","Asian or Pacific Islander","A-PI",16,4081,3.92 (Unreliable)
+,"Kentucky","21","Black or African American","2054-5",160,17138,9.34
+,"Kentucky","21","White","2106-3",768,140239,5.48
+,"Kentucky","21","Not Reported","100",1297,156197,8.30
+,"Louisiana","22","Asian or Pacific Islander","A-PI",16,4382,3.65 (Unreliable)
+,"Louisiana","22","Black or African American","2054-5",752,71430,10.53
+,"Louisiana","22","White","2106-3",582,102656,5.67
+,"Louisiana","22","Not Reported","100",1659,171244,9.69
+,"Maine","23","Black or African American","2054-5",12,1754,6.84 (Unreliable)
+,"Maine","23","White","2106-3",190,33565,5.66
+,"Maine","23","Not Reported","100",276,35638,7.74
+,"Maryland","24","Asian or Pacific Islander","A-PI",77,17328,4.44
+,"Maryland","24","Black or African American","2054-5",713,74498,9.57
+,"Maryland","24","White","2106-3",503,120052,4.19
+,"Maryland","24","Not Reported","100",1585,205621,7.71
+,"Massachusetts","25","Asian or Pacific Islander","A-PI",57,20010,2.85
+,"Massachusetts","25","Black or African American","2054-5",205,30078,6.82
+,"Massachusetts","25","White","2106-3",540,158433,3.41
+,"Massachusetts","25","Not Reported","100",933,204149,4.57
+,"Michigan","26","American Indian or Alaska Native","1002-5",11,1964,5.60 (Unreliable)
+,"Michigan","26","Asian or Pacific Islander","A-PI",63,14083,4.47
+,"Michigan","26","Black or African American","2054-5",868,66732,13.01
+,"Michigan","26","White","2106-3",1185,246565,4.81
+,"Michigan","26","Not Reported","100",2622,311375,8.42
+,"Minnesota","27","American Indian or Alaska Native","1002-5",40,3912,10.22
+,"Minnesota","27","Asian or Pacific Islander","A-PI",103,16800,6.13
+,"Minnesota","27","Black or African American","2054-5",228,27363,8.33
+,"Minnesota","27","White","2106-3",598,153891,3.89
+,"Minnesota","27","Not Reported","100",1153,191883,6.01
+,"Mississippi","28","American Indian or Alaska Native","1002-5",11,721,15.26 (Unreliable)
+,"Mississippi","28","Black or African American","2054-5",552,49431,11.17
+,"Mississippi","28","White","2106-3",387,59236,6.53
+,"Mississippi","28","Not Reported","100",1242,105304,11.79
+,"Missouri","29","American Indian or Alaska Native","1002-5",10,1176,8.50 (Unreliable)
+,"Missouri","29","Asian or Pacific Islander","A-PI",36,6794,5.30
+,"Missouri","29","Black or African American","2054-5",384,35747,10.74
+,"Missouri","29","White","2106-3",934,174713,5.35
+,"Missouri","29","Not Reported","100",1691,207723,8.14
+,"Montana","30","American Indian or Alaska Native","1002-5",44,4014,10.96
+,"Montana","30","White","2106-3",126,29485,4.27
+,"Montana","30","Not Reported","100",222,33197,6.69
+,"Nebraska","31","American Indian or Alaska Native","1002-5",14,1658,8.44 (Unreliable)
+,"Nebraska","31","Asian or Pacific Islander","A-PI",14,3098,4.52 (Unreliable)
+,"Nebraska","31","Black or African American","2054-5",74,6531,11.33
+,"Nebraska","31","White","2106-3",310,64777,4.79
+,"Nebraska","31","Not Reported","100",568,73245,7.75
+,"Nevada","32","American Indian or Alaska Native","1002-5",12,1394,8.61 (Unreliable)
+,"Nevada","32","Asian or Pacific Islander","A-PI",60,10583,5.67
+,"Nevada","32","Black or African American","2054-5",154,16550,9.31
+,"Nevada","32","White","2106-3",401,77983,5.14
+,"Nevada","32","Not Reported","100",686,100532,6.82
+,"New Hampshire","33","White","2106-3",115,33230,3.46
+,"New Hampshire","33","Not Reported","100",179,36493,4.91
+,"New Jersey","34","Asian or Pacific Islander","A-PI",113,37546,3.01
+,"New Jersey","34","Black or African American","2054-5",441,52560,8.39
+,"New Jersey","34","White","2106-3",701,211302,3.32
+,"New Jersey","34","Not Reported","100",1494,302344,4.94
+,"New Mexico","35","American Indian or Alaska Native","1002-5",60,8883,6.75
+,"New Mexico","35","Black or African American","2054-5",18,1990,9.05 (Unreliable)
+,"New Mexico","35","White","2106-3",313,57378,5.46
+,"New Mexico","35","Not Reported","100",437,64908,6.73
+,"New York","36","American Indian or Alaska Native","1002-5",13,2405,5.41 (Unreliable)
+,"New York","36","Asian or Pacific Islander","A-PI",240,79840,3.01
+,"New York","36","Black or African American","2054-5",1047,132405,7.91
+,"New York","36","White","2106-3",1690,462864,3.65
+,"New York","36","Not Reported","100",3437,627854,5.47
+,"North Carolina","37","American Indian or Alaska Native","1002-5",70,5759,12.15
+,"North Carolina","37","Asian or Pacific Islander","A-PI",83,18158,4.57
+,"North Carolina","37","Black or African American","2054-5",1106,98202,11.26
+,"North Carolina","37","White","2106-3",1194,235685,5.07
+,"North Carolina","37","Not Reported","100",3258,358758,9.08
+,"North Dakota","38","American Indian or Alaska Native","1002-5",26,2892,8.99
+,"North Dakota","38","Black or African American","2054-5",17,2278,7.46 (Unreliable)
+,"North Dakota","38","White","2106-3",135,25606,5.27
+,"North Dakota","38","Not Reported","100",172,29738,5.78
+,"Ohio","39","Asian or Pacific Islander","A-PI",76,14545,5.23
+,"Ohio","39","Black or African American","2054-5",1016,75699,13.42
+,"Ohio","39","White","2106-3",1749,315374,5.55
+,"Ohio","39","Not Reported","100",3602,387213,9.30
+,"Oklahoma","40","American Indian or Alaska Native","1002-5",141,17412,8.10
+,"Oklahoma","40","Asian or Pacific Islander","A-PI",34,5155,6.60
+,"Oklahoma","40","Black or African American","2054-5",205,16034,12.79
+,"Oklahoma","40","White","2106-3",708,110556,6.40
+,"Oklahoma","40","Not Reported","100",1300,144365,9.00
+,"Oregon","41","American Indian or Alaska Native","1002-5",12,2370,5.06 (Unreliable)
+,"Oregon","41","Asian or Pacific Islander","A-PI",45,9183,4.90
+,"Oregon","41","Black or African American","2054-5",40,4456,8.98
+,"Oregon","41","White","2106-3",517,111668,4.63
+,"Oregon","41","Not Reported","100",677,120227,5.63
+,"Pennsylvania","42","American Indian or Alaska Native","1002-5",12,1216,9.87 (Unreliable)
+,"Pennsylvania","42","Asian or Pacific Islander","A-PI",90,21688,4.15
+,"Pennsylvania","42","Black or African American","2054-5",767,70707,10.85
+,"Pennsylvania","42","White","2106-3",1570,314037,5.00
+,"Pennsylvania","42","Not Reported","100",2888,393567,7.34
+,"Rhode Island","44","Black or African American","2054-5",49,4418,11.09
+,"Rhode Island","44","White","2106-3",114,24596,4.63
+,"Rhode Island","44","Not Reported","100",172,30834,5.58
+,"South Carolina","45","Asian or Pacific Islander","A-PI",21,4291,4.89
+,"South Carolina","45","Black or African American","2054-5",596,55181,10.80
+,"South Carolina","45","White","2106-3",543,110638,4.91
+,"South Carolina","45","Not Reported","100",1578,170709,9.24
+,"South Dakota","46","American Indian or Alaska Native","1002-5",46,5784,7.95
+,"South Dakota","46","Black or African American","2054-5",13,1438,9.04 (Unreliable)
+,"South Dakota","46","White","2106-3",181,27473,6.59
+,"South Dakota","46","Not Reported","100",307,33530,9.16
+,"Tennessee","47","Asian or Pacific Islander","A-PI",27,6896,3.92
+,"Tennessee","47","Black or African American","2054-5",623,53137,11.72
+,"Tennessee","47","White","2106-3",1051,181503,5.79
+,"Tennessee","47","Not Reported","100",2089,242671,8.61
+,"Texas","48","American Indian or Alaska Native","1002-5",20,3548,5.64
+,"Texas","48","Asian or Pacific Islander","A-PI",273,67529,4.04
+,"Texas","48","Black or African American","2054-5",1578,161365,9.78
+,"Texas","48","White","2106-3",4509,905831,4.98
+,"Texas","48","Not Reported","100",8414,1131525,7.44
+,"Utah","49","Asian or Pacific Islander","A-PI",49,6098,8.04
+,"Utah","49","Black or African American","2054-5",27,2686,10.05
+,"Utah","49","White","2106-3",710,132063,5.38
+,"Utah","49","Not Reported","100",927,138182,6.71
+,"Vermont","50","White","2106-3",70,15481,4.52
+,"Vermont","50","Not Reported","100",77,15833,4.86
+,"Virginia","51","Asian or Pacific Islander","A-PI",113,26630,4.24
+,"Virginia","51","Black or African American","2054-5",643,69227,9.29
+,"Virginia","51","White","2106-3",959,201067,4.77
+,"Virginia","51","Not Reported","100",2255,286204,7.88
+,"Washington","53","American Indian or Alaska Native","1002-5",34,5970,5.70
+,"Washington","53","Asian or Pacific Islander","A-PI",127,35461,3.58
+,"Washington","53","Black or African American","2054-5",163,18043,9.03
+,"Washington","53","White","2106-3",781,199068,3.92
+,"Washington","53","Not Reported","100",1512,250330,6.04
+,"West Virginia","54","Black or African American","2054-5",30,2436,12.32
+,"West Virginia","54","White","2106-3",336,51898,6.47
+,"West Virginia","54","Not Reported","100",462,51450,8.98
+,"Wisconsin","55","American Indian or Alaska Native","1002-5",33,2793,11.82
+,"Wisconsin","55","Asian or Pacific Islander","A-PI",66,9684,6.82
+,"Wisconsin","55","Black or African American","2054-5",313,22911,13.66
+,"Wisconsin","55","White","2106-3",766,156955,4.88
+,"Wisconsin","55","Not Reported","100",1384,182424,7.59
+,"Wyoming","56","White","2106-3",103,18565,5.55
+,"Wyoming","56","Not Reported","100",123,18414,6.68
+"---"
+"Dataset: Linked Birth / Infant Death Records, 2007-2023"
+"Query Parameters:"
+"Year of Death: 2017; 2018; 2019; 2020; 2021; 2022; 2023"
+"Group By: State; Mother's Bridged Race"
+"Show Totals: Disabled"
+"Show Zero Values: False"
+"Show Suppressed: False"
+"Calculate Rates Per: 1,000"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/lbd.html for more information."
+"---"
+"Query Date: May 5, 2026 11:16:33 PM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Linked Birth / Infant Deaths on CDC WONDER Online Database. Data are from the Linked Birth / Infant Deaths Records"
+"2007-2023, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative"
+"Program. Accessed at http://wonder.cdc.gov/lbd-current.html on May 5, 2026 11:16:33 PM"
+"---"
+Messages:
+"1. Totals are not available for these results due to suppression constraints. More Information:"
+"http://wonder.cdc.gov/wonder/help/faq.html#Privacy."
+"2. Rows with zero Deaths are hidden. Use Quick Options above to show zero rows."
+"3. Rows with suppressed Deaths are hidden. Use Quick Options above to show suppressed rows."
+"---"
+Caveats:
+"1. 'Suppressed' appears instead of death, birth, and rate values when the death value represents 0-9 sub-national events. This"
+"is because the data do not meet the criteria for confidentiality constraints. More information:"
+"http://wonder.cdc.gov/wonder/help/lbd.html#Assurance of Confidentiality."
+"2. 'Unreliable' appears for rates when there are fewer than 20 deaths in the numerator. This is because the figure does not meet"
+"the NCHS standard of reliability or precision. More information: http://wonder.cdc.gov/wonder/help/lbd.html#Unreliable."
+"3. Infant deaths are weighted so numbers may not exactly add to totals due to rounding. More information:"
+"http://wonder.cdc.gov/wonder/help/lbd.html#WeightFactors-Totals."
+"4. Note that there may be slight differences in the number of infant deaths when comparing the Linked Birth / Death Records to"
+"the other vital statistics. More information: http://wonder.cdc.gov/wonder/help/lbd.html#Weight Factors."
+"5. Beginning with 2020, bridged race is no longer available."
